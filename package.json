@@ -1,0 +1,14 @@
+{
+  "name": "opencode-kunavo-cost",
+  "version": "0.1.0",
+  "description": "Inspect long-context tiers, cached input and reasoning costs in OpenCode's terminal UI using local Kunavo rates.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["opencode-plugin", "opencode", "token-usage", "cost", "kunavo"],
+  "exports": { "./tui": "./tui.js" },
+  "peerDependencies": { "@opencode/plugin": "2.6.x" },
+  "scripts": { "test": "node --test tests/*.test.js", "demo": "node demo.js" },
+  "repository": { "type": "git", "url": "git+https://github.com/cooldk/opencode-kunavo-cost.git" },
+  "homepage": "https://github.com/cooldk/opencode-kunavo-cost#readme",
+  "author": "Kunavo (https://kunavo.com)"
+}
