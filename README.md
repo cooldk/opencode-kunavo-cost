@@ -2,7 +2,7 @@
 
 See when a long prompt changes the price of a whole model call. Two local commands in the OpenCode terminal show how much each token class contributes and let you try a second rate card on the same token counts.
 
-[简体中文](README.zh-CN.md) · [How the calculation works](#how-the-calculation-works) · [Local verification](#local-verification)
+[Try three synthetic requests in your browser](https://cooldk.github.io/kunavo-examples/opencode/cache/) · [简体中文](README.zh-CN.md) · [How the calculation works](#how-the-calculation-works) · [Local verification](#local-verification)
 
 ```text
 Kunavo • step costs
@@ -61,6 +61,10 @@ The [bundled price snapshot](rates.js) comes from the [public Kunavo catalog](ht
 - Use the standard write rate. The counters do not identify cache TTL. A quote with a different model assumes the same tokenizer results and cache behavior. Actual bills can differ with prices, discounts, cache retention or account settings.
 
 Only completed assistant steps with usable counts are eligible. Errors, retries, incomplete messages, unknown models and steps above the selected limits are shown as skipped. Compactions, background title calls, other sessions and anything outside the current loaded history are excluded. Use the provider's usage records for reconciliation.
+
+## What if a cache hit crosses the threshold?
+
+With 172,000 fresh tokens and 100,000 cached reads, add one more cached read. Now replace a fresh token instead. These changes affect total input differently. The [offline experiment](https://github.com/cooldk/kunavo-examples/tree/1038d873ce3416652116e73e2793244d7ed8fefb/docs/opencode/cache) uses this release’s calculator and exports the three estimates as CSV. Its tests pin the source files by their hashes. Unlike a live run, you can vary the counters without relying on a particular tokenizer or cache block size.
 
 ## Local verification
 

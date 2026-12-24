@@ -2,7 +2,11 @@
 
 同一个会话的两次请求即使合计超过长上下文门槛，也可能都按基础价格计费。这个插件在终端内逐步计算费用，分开显示新输入、缓存读写和输出，并允许你换一个模型的价目表试算。
 
-[English](README.md) · [本地价目表](rates.js)
+[在浏览器比较三个请求](https://cooldk.github.io/kunavo-examples/opencode/cache/?lang=zh) · [English](README.md) · [本地价目表](rates.js)
+
+## 先试算一次
+
+保留 172,000 个新输入和 100,000 个缓存读取。在此基础上额外读一个缓存 token，再试试用一个缓存 token 替换一个新输入。两次调整的输入总量不同，可能落在两个价格档。浏览器里的演示读取模拟计数并支持导出 CSV，使用插件 v0.1.0 的同一套算法和价目。可在[实验目录](https://github.com/cooldk/kunavo-examples/tree/1038d873ce3416652116e73e2793244d7ed8fefb/docs/opencode/cache)复核。
 
 ## 安装
 
