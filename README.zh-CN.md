@@ -8,6 +8,12 @@
 
 保留 172,000 个新输入和 100,000 个缓存读取。在此基础上额外读一个缓存 token，再试试用一个缓存 token 替换一个新输入。两次调整的输入总量不同，可能落在两个价格档。浏览器里的演示读取模拟计数并支持导出 CSV，使用插件 v0.1.0 的同一套算法和价目。可在[实验目录](https://github.com/cooldk/kunavo-examples/tree/1038d873ce3416652116e73e2793244d7ed8fefb/docs/opencode/cache)复核。
 
+## 能试算，就能在新会话里调用吗？
+
+试算使用旧会话的 token 数和本地价格。2026 年 12 月 28 日核对时，23 份本地价目中有 22 份与[公开聊天目录](https://kunavo.com/pricing.json)一致，包括输入、输出、缓存、长上下文价格和 token 限制。多出的一份是 [GPT-6 Luna](https://kunavo.com/models/gpt-6-luna)，当时已暂停供应。v0.1.0 保留这份价目供历史比较。新会话选模型前，请先查当前目录。
+
+钱包有余额，密钥也可能因为限额为零而无法消费。充值前可以先看[零限额示例](https://cooldk.github.io/kunavo-examples/balance/?lang=zh&example=paused#claudebar)。单步请求如何计入缓存读取，可参考 Kunavo 在 [OSSDrop 发布的英文教程](https://ossdrop.com/blog/opencode-cache-read-cost-estimate)。
+
 ## 安装
 
 已在 macOS ARM64 的 OpenCode 2.6.7 终端上验证。OpenCode 提供插件运行环境。查看已有会话无需 API 密钥。

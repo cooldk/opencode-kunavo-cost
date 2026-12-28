@@ -19,6 +19,12 @@ Excludes compaction and background calls
 Local rates 2026-12-23 • estimate only
 ```
 
+## Does a quote mean I can run that model?
+
+A quote replays recorded token counts against a local price. On December 28, 2026, 22 of the 23 bundled rate cards matched the [public chat catalog](https://kunavo.com/pricing.json), including the input, output, cache and long-context rates and token limits. The extra card was [GPT-6 Luna](https://kunavo.com/models/gpt-6-luna), which Kunavo listed as paused. It stays in v0.1.0 for historical comparisons. Check the live catalog before choosing a model for a new session.
+
+A funded wallet can still have a paused key. [Try the $0 key example](https://cooldk.github.io/kunavo-examples/balance/?lang=en&example=paused#claudebar) before topping up. For a worked example of how cache reads affect one step, see the [OSSDrop walkthrough](https://ossdrop.com/blog/opencode-cache-read-cost-estimate) by Kunavo.
+
 ## Install
 
 Tested in OpenCode 2.6.7 on macOS ARM64. This is a TUI-only plugin. The CLI provides the plugin SDK. You do not need an API key to inspect existing messages.
