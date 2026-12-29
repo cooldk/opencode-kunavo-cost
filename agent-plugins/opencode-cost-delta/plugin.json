@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "opencode-cost-delta",
+  "version": "0.1.0",
+  "description": "Explain an OpenCode cost change from two sets of step counters. Separate token mix from whole-request repricing using three frozen Kunavo examples.",
+  "author": { "name": "Kunavo", "url": "https://kunavo.com" },
+  "repository": "https://github.com/cooldk/opencode-kunavo-cost",
+  "license": "MIT",
+  "keywords": ["opencode", "token-usage", "cache", "cost-comparison"]
+}
