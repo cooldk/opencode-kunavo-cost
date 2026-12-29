@@ -8,6 +8,8 @@
 
 保留 172,000 个新输入和 100,000 个缓存读取。在此基础上额外读一个缓存 token，再试试用一个缓存 token 替换一个新输入。两次调整的输入总量不同，可能落在两个价格档。浏览器里的演示读取模拟计数并支持导出 CSV，使用插件 v0.1.0 的同一套算法和价目。可在[实验目录](https://github.com/cooldk/kunavo-examples/tree/1038d873ce3416652116e73e2793244d7ed8fefb/docs/opencode/cache)复核。
 
+[对照两次请求的费用变化](agent-plugins/opencode-cost-delta/README.md)。这个独立示例将差额分为用量变化与整次跨档调价两部分。用 Node.js 22 或更高版本在本地运行，不用安装插件或填写密钥。
+
 ## 能试算，就能在新会话里调用吗？
 
 试算使用旧会话的 token 数和本地价格。2026 年 12 月 28 日核对时，23 份本地价目中有 22 份与[公开聊天目录](https://kunavo.com/pricing.json)一致，包括输入、输出、缓存、长上下文价格和 token 限制。多出的一份是 [GPT-6 Luna](https://kunavo.com/models/gpt-6-luna)，当时已暂停供应。v0.1.0 保留这份价目供历史比较。新会话选模型前，请先查当前目录。

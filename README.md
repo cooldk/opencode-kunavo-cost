@@ -19,6 +19,8 @@ Excludes compaction and background calls
 Local rates 2026-12-23 • estimate only
 ```
 
+[Explain a change between two steps](agent-plugins/opencode-cost-delta/README.md) with a separate offline calculator. It splits the USD difference into token-count changes and whole-step repricing. No installation or key is required when running the example with Node.js 22 or later.
+
 ## Does a quote mean I can run that model?
 
 A quote replays recorded token counts against a local price. On December 28, 2026, 22 of the 23 bundled rate cards matched the [public chat catalog](https://kunavo.com/pricing.json), including the input, output, cache and long-context rates and token limits. The extra card was [GPT-6 Luna](https://kunavo.com/models/gpt-6-luna), which Kunavo listed as paused. It stays in v0.1.0 for historical comparisons. Check the live catalog before choosing a model for a new session.
