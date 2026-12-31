@@ -1,0 +1,106 @@
+[
+  {
+    "version": "2.6.7",
+    "source": "isolated session records, completion timestamps normalized",
+    "steps": [
+      {
+        "type": "assistant",
+        "model": {
+          "providerID": "gomodel",
+          "id": "quick"
+        },
+        "finish": "stop",
+        "time": {
+          "completed": 1
+        },
+        "tokens": {
+          "input": 7,
+          "output": 2,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        }
+      },
+      {
+        "type": "assistant",
+        "model": {
+          "providerID": "gomodel",
+          "id": "kunavo/claude-haiku-4-5"
+        },
+        "finish": "stop",
+        "time": {
+          "completed": 2
+        },
+        "tokens": {
+          "input": 7,
+          "output": 2,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        }
+      }
+    ],
+    "summary": {
+      "omitted": 2,
+      "exactSteps": 0,
+      "simulatedSteps": 2,
+      "simulatedPrice": "$0.0000238"
+    }
+  },
+  {
+    "version": "2.7.0",
+    "source": "isolated session records, completion timestamps normalized",
+    "steps": [
+      {
+        "type": "assistant",
+        "model": {
+          "providerID": "gomodel",
+          "id": "quick"
+        },
+        "finish": "stop",
+        "time": {
+          "completed": 1
+        },
+        "tokens": {
+          "input": 7,
+          "output": 2,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        }
+      },
+      {
+        "type": "assistant",
+        "model": {
+          "providerID": "gomodel",
+          "id": "kunavo/claude-haiku-4-5"
+        },
+        "finish": "stop",
+        "time": {
+          "completed": 2
+        },
+        "tokens": {
+          "input": 7,
+          "output": 2,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        }
+      }
+    ],
+    "summary": {
+      "omitted": 2,
+      "exactSteps": 0,
+      "simulatedSteps": 2,
+      "simulatedPrice": "$0.0000238"
+    }
+  }
+]

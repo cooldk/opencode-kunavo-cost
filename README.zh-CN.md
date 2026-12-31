@@ -39,6 +39,10 @@
 
 要卸载，先移除配置中的插件路径，重启后再删除克隆目录。
 
+## GoModel 调用成功，为什么统计是零步？
+
+从当前仓库运行 `node examples/gomodel/compare.js`，可在本地对照[两版 CLI 的样例记录](examples/gomodel/)。短别名和完整型号的服务商 ID 都是 `gomodel`。插件跳过这两次调用，不能由此判断服务免费。请先[核对网关前缀和上游型号](https://kunavo.com/zh/docs/integrations/gomodel?utm_source=github.com&utm_medium=referral&utm_campaign=oc_gm_compare_1839&utm_content=zh)，再决定是否按单一型号试算。
+
 ## 使用
 
 - `/kunavo-cost` 读取当前会话中已加载的助手消息。只统计服务商 ID 为 `kunavo` 且模型 ID 与目录完全相同的步骤。自定义别名会跳过。

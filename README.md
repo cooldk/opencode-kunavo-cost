@@ -50,6 +50,10 @@ Tested in OpenCode 2.6.7 on macOS ARM64. This is a TUI-only plugin. The CLI prov
 
 To uninstall, remove the entry, restart OpenCode and remove the cloned directory. No install script or package manager is required.
 
+## A successful GoModel request shows zero matching steps
+
+Run `node examples/gomodel/compare.js` from this checkout. In [two local CLI replays](examples/gomodel/), both the short alias and the fully qualified model used provider ID `gomodel`. The default calculation skipped both. The model name alone cannot identify the service that billed you. [Check the upstream model and gateway prefix](https://kunavo.com/docs/integrations/gomodel?utm_source=github.com&utm_medium=referral&utm_campaign=oc_gm_compare_1839&utm_content=en) before comparing a quote.
+
 ## Which command should I use?
 
 | Command | Scope |
